@@ -57,10 +57,8 @@ Open to collaborate on innovative data science projects and research opportuniti
 ## 📊 GitHub Metrics
 
 <div align="center">
-  
-  ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=agarenhas&show_icons=true&theme=radical)
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=agarenhas&layout=compact&theme=radical)
-
+  <img src="https://github-readme-stats.vercel.app/api?username=agarenhas&show_icons=true&theme=radical" alt="Your GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=agarenhas&layout=compact&theme=radical" alt="Top Languages" />
 </div>
 
 ## 📫 Let's Connect!
